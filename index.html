@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nia Tebidze</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      display: grid;
+      grid-template-columns: 30% 70%;
+      min-height: 100vh;
+      font-family: sans-serif;
+      color: #333;
+    }
+
+    aside {
+      background-color: #f4f4f4;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    aside img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+    }
+
+    aside h1 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    aside p {
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    aside nav a {
+      display: block;
+      margin: 0.3rem 0;
+      text-decoration: none;
+      color: #007acc;
+      font-weight: bold;
+    }
+
+    main {
+      padding: 2rem;
+    }
+
+    main h2 {
+      margin-bottom: 1rem;
+    }
+
+    section {
+      margin-bottom: 2rem;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+      }
+
+      aside {
+        flex-direction: row;
+        justify-content: center;
+        gap: 2rem;
+      }
+
+      aside img {
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <aside>
+    <img src="https://via.placeholder.com/150?text=Nia" alt="Nia Tebidze">
+    <div>
+      <h1>Nia Tebidze</h1>
+      <p>Student at Summer School</p>
+      <nav>
+        <a href="mailto:nia656@din.ge">📧 Email</a>
+        <a href="https://github.com/avtotrainer/nia" target="_blank">💻 GitHub</a>
+        <a href="https://avtotrainer.github.io/nia" target="_blank">🌐 Website</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main>
+    <section>
+      <h2>About Me</h2>
+      <p>
+        I’m Nia, and I participated in a summer school program where I learned the basics of web development, Linux, and programming tools. This site is a sample project created to showcase my progress.
+      </p>
+    </section>
+
+    <section>
+      <h2>Skills Acquired</h2>
+      <ul>
+        <li>HTML5 / CSS3 Basics</li>
+        <li>Using GitHub for hosting</li>
+        <li>Terminal and Linux introduction</li>
+        <li>Daily blogging with teammates</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>My Projects</h2>
+      <p>
+        🌿 Summer Camp Blog (team work)<br/>
+        🖥 Personal Portfolio<br/>
+        📁 Markdown notes using GitHub
+      </p>
+    </section>
+  </main>
+</body>
+</html>
